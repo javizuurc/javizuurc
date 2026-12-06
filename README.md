@@ -1,7 +1,6 @@
 # 💫 About Me:
 - 🔭 I’m currently working on [OrionAIoT](https://orionaiot.com/)<br><br>
 - 🌱 I’m currently learning **Big Data & AI**<br><br>
-- 🤝 I’m looking for help with **NewsHub**<br><br>
 - 💬 Ask me about **gym**<br><br>
 - 📫 How to reach me **javiercruz.business@gmail.com**
 
